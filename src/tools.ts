@@ -20,7 +20,7 @@ export const TOOLS = [
 					description:
 						"REQUIRED, must be true: the person whose profile this is asked for this check and will receive the result. Never a candidate or an employee.",
 				},
-				role: { type: "string", enum: ["engineer", "engineering_manager"], description: "Default engineer" },
+				role: { type: "string", enum: ["engineer", "engineering_manager", "graduate"], description: "Default engineer. graduate = final-year student or fresh graduate, scored on its own scale" },
 				country: {
 					type: "string",
 					minLength: 2,

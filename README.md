@@ -189,7 +189,7 @@ Set `PROFILE_STRENGTH_API_KEY` for an API key, or `APIFY_TOKEN` for an Apify tok
 | `get_balance` | Returns the credit on your API key | Free |
 | `buy_credits` | Returns a Stripe Checkout link for a $10 or $50 credit pack | Free to call |
 
-`score_profile` needs `full_name`, `requested_by_subject: true` and at least one source: `linkedin_url`, `github`, `website_url`, or your own LinkedIn as `linkedin_pdf`, `linkedin_text` or `linkedin_json`. Optional: `role` (`engineer` or `engineering_manager`), `country` (two letters, for local search results), `aim` (a target role or up to two job-ad links; the plan then serves it), `batch`, `member_code`. [The docs](https://www.engineeringleaders.io/engineering-profile-strength/docs/) describe each field.
+`score_profile` needs `full_name`, `requested_by_subject: true` and at least one source: `linkedin_url`, `github`, `website_url`, or your own LinkedIn as `linkedin_pdf`, `linkedin_text` or `linkedin_json`. Optional: `role` (`engineer`, `engineering_manager` or `graduate`; a graduate is scored on its own scale), `country` (two letters, for local search results), `aim` (a target role or up to two job-ad links; the plan then serves it), `batch`, `member_code`. [The docs](https://www.engineeringleaders.io/engineering-profile-strength/docs/) describe each field.
 
 Try it in your assistant:
 
