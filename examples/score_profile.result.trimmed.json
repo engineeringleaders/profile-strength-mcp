@@ -1,0 +1,86 @@
+{
+  "_note": "Fictional example (Dorota Zelvická is invented, and so are her employers and links). Shape of a real result, trimmed to 2 of 10 areas. Real results carry every area, a fix per area and the time and gain of each plan item.",
+  "multiplier": 0.72,
+  "step": 3,
+  "step_name": "Warming up",
+  "role": "engineer",
+  "on_edge": false,
+  "areas": [
+    {
+      "id": "headline",
+      "level": 0.5,
+      "evidence": [
+        {
+          "quote": "Senior Backend Engineer at Tolvanto",
+          "url": "https://linkedin.example/in/dorota-zelvicka",
+          "date": ""
+        },
+        {
+          "quote": "Backend engineer with 8 years of experience. Java, Kotlin, microservices, SQL.",
+          "url": "https://linkedin.example/in/dorota-zelvicka",
+          "date": ""
+        }
+      ],
+      "fix": {
+        "action": "Rewrite the headline with your technology and your domain, payments.",
+        "time": "20 minutes"
+      }
+    },
+    {
+      "id": "ai_fluency",
+      "level": 0,
+      "evidence": [],
+      "fix": {
+        "action": "Write one post on how you use AI in your work.",
+        "time": "1 hour"
+      }
+    }
+  ],
+  "plan": {
+    "today": [],
+    "week": [
+      {
+        "area": "readability",
+        "action": "Make your title, dates and years agree on LinkedIn, GitHub and your CV."
+      },
+      {
+        "area": "headline",
+        "action": "Rewrite the headline with technology and domain."
+      }
+    ],
+    "month": [
+      {
+        "area": "outcomes",
+        "action": "Turn each role into results with a number."
+      }
+    ],
+    "quarter": [
+      {
+        "area": "ai_fluency",
+        "action": "Write one post on how you use AI at work."
+      }
+    ]
+  },
+  "facts_that_disagree": [
+    {
+      "fact": "Title at Tolvanto",
+      "versions": [
+        "Senior Backend Engineer (LinkedIn)",
+        "Backend developer (GitHub)",
+        "Lead Backend Developer (CV)"
+      ]
+    },
+    {
+      "fact": "Years of experience",
+      "versions": [
+        "8 years (LinkedIn)",
+        "10+ years (CV)"
+      ]
+    }
+  ],
+  "could_not_see": [
+    "Talks or posts of her own in the last 12 months"
+  ],
+  "member_code_status": "none",
+  "label": "career advice, not a hiring assessment"
+}

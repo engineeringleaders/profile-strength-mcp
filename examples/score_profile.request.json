@@ -1,0 +1,16 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "score_profile",
+    "arguments": {
+      "full_name": "Dorota Zelvická",
+      "requested_by_subject": true,
+      "role": "engineer",
+      "country": "CZ",
+      "linkedin_text": "Dorota Zelvická. Senior Backend Engineer at Tolvanto. Brno, Czechia. About: Backend engineer with 8 years of experience. Java, Kotlin, microservices, SQL. Experience: Tolvanto, Senior Backend Engineer, Mar 2021 - Present. Responsible for the payouts service and its integrations with banking partners. Onboarded three new engineers to the payouts codebase.",
+      "aim": "Staff backend engineer in fintech"
+    }
+  }
+}

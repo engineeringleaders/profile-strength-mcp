@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.engineeringleaders/profile-strength",
+  "title": "Engineering Profile Strength",
+  "description": "Scores how a developer's public profile looks to recruiters and AI screening. Paid per check.",
+  "websiteUrl": "https://www.engineeringleaders.io/engineering-profile-strength/",
+  "repository": {
+    "url": "https://github.com/engineeringleaders/profile-strength-mcp",
+    "source": "github"
+  },
+  "version": "0.2.2",
+  "icons": [
+    {
+      "src": "https://www.engineeringleaders.io/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.engineeringleaders.io/mcp/profile-strength",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key from Engineering Leaders Community (prefix elc_; older keys eps_), or send x-apify-token with an Apify token instead. $0.09 per check ($0.07 with batch=true).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

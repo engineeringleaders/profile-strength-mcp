@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "You are using your own Apify token: Apify bills you and no credits are used."
+      }
+    ]
+  }
+}

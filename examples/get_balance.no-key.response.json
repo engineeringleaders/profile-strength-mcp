@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Authentication required. Send `Authorization: Bearer <API key>` (new keys start at $0.00: call buy_credits first) or `x-apify-token: <your Apify token>` to be billed by Apify instead."
+      }
+    ],
+    "isError": true
+  }
+}

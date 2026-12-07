@@ -1,0 +1,50 @@
+{
+  "name": "@engineeringleaders/profile-strength-mcp",
+  "version": "0.2.2",
+  "description": "Stdio bridge to the Engineering Profile Strength MCP server: scores how your own developer or engineering manager profile looks to recruiters and AI screening, and returns a plan.",
+  "mcpName": "io.engineeringleaders/profile-strength",
+  "license": "MIT",
+  "author": "Engineering Leaders Community s.r.o.",
+  "homepage": "https://www.engineeringleaders.io/engineering-profile-strength/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/engineeringleaders/profile-strength-mcp.git"
+  },
+  "bugs": "https://github.com/engineeringleaders/profile-strength-mcp/issues",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "linkedin",
+    "github",
+    "career",
+    "developer-profile",
+    "engineering-manager"
+  ],
+  "type": "module",
+  "bin": {
+    "profile-strength-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "start": "node dist/index.js",
+    "test": "tsc && vitest run",
+    "test:live": "tsc && LIVE=1 vitest run",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "6.0.3",
+    "vitest": "3.2.7"
+  }
+}

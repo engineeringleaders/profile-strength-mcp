@@ -1,0 +1,107 @@
+{
+  "status": "demo",
+  "label": "Fictional example. Fill in your full name and your LinkedIn URL, tick the confirmation and run it to get yours.",
+  "message": "Fictional example. Nothing was scored and nothing was charged. Run the Actor with your own LinkedIn URL (full_name, requested_by_subject: true and a source) to get your own result.",
+  "persona": "Dorota Zelvická (fictional), senior backend engineer in Brno",
+  "first_check": {
+    "date": "2026-11-01",
+    "multiplier": 0.72,
+    "step": 3,
+    "step_name": "Warming up",
+    "role": "engineer",
+    "areas": [
+      {
+        "area": "headline",
+        "level": 0.5
+      },
+      {
+        "area": "outcomes",
+        "level": 1
+      },
+      {
+        "area": "proof_of_work",
+        "level": 0.5
+      },
+      {
+        "area": "ai_fluency",
+        "level": 0
+      },
+      {
+        "area": "voice",
+        "level": 0
+      },
+      {
+        "area": "third_party_proof",
+        "level": 1
+      },
+      {
+        "area": "grows_others",
+        "level": 0.5
+      },
+      {
+        "area": "network",
+        "level": 1
+      },
+      {
+        "area": "readability",
+        "level": 0.5
+      },
+      {
+        "area": "recency",
+        "level": 0.5
+      }
+    ]
+  },
+  "top_gaps": [
+    "Headline names a title and an employer, no technology and no domain.",
+    "Roles list duties, not results.",
+    "No post or talk of her own in 12 months, and no sign of AI use in her work."
+  ],
+  "facts_that_disagree": [
+    {
+      "fact": "Title at Tolvanto",
+      "versions": [
+        "Senior Backend Engineer (LinkedIn)",
+        "Backend developer (GitHub)",
+        "Lead Backend Developer (CV)"
+      ]
+    },
+    {
+      "fact": "Dates at Tolvanto",
+      "versions": [
+        "Mar 2021-Present (LinkedIn)",
+        "2020-2026 (CV)"
+      ]
+    },
+    {
+      "fact": "Years of experience",
+      "versions": [
+        "8 years (LinkedIn)",
+        "10+ years (CV)"
+      ]
+    }
+  ],
+  "plan": {
+    "this_week": [
+      "Make the title, dates and years agree in every place (45 minutes)",
+      "Rewrite the headline with technology and domain",
+      "Fix the dead CV link and the 'Present' date"
+    ],
+    "this_month": [
+      "Turn each role into results with a number (two evenings)"
+    ],
+    "this_quarter": [
+      "Write one post on how she uses AI at work (one hour)",
+      "Add one talk or article"
+    ]
+  },
+  "re_check": {
+    "after_days": 30,
+    "multiplier": 1.02,
+    "step": 5,
+    "step_name": "On the radar",
+    "note": "Illustrative numbers, shown to explain the report format."
+  },
+  "sample_report_url": "https://www.engineeringleaders.io/engineering-profile-strength/sample-report.pdf",
+  "try_it": "Run with your own LinkedIn URL to get yours."
+}
