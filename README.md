@@ -20,6 +20,7 @@ This repo is the open connector, MIT licensed: the server card, client setup, ex
 | | |
 |---|---|
 | Remote MCP endpoint | `https://mcp.engineeringleaders.io/mcp/profile-strength` (streamable HTTP) |
+| REST API | `https://api.engineeringleaders.io/v1/` ([OpenAPI 3.1](https://api.engineeringleaders.io/v1/openapi.json), [reference](https://www.engineeringleaders.io/engineering-profile-strength/api/)) |
 | A2A endpoint | `https://api.engineeringleaders.io/a2a/profile-strength` ([agent card](https://api.engineeringleaders.io/a2a/profile-strength/agent-card.json)) |
 | Server card | [`/mcp/profile-strength/server-card`](https://mcp.engineeringleaders.io/mcp/profile-strength/server-card), and [`server.json`](server.json) here |
 | For AI assistants | [llms.txt](https://api.engineeringleaders.io/llms.txt) |
@@ -197,6 +198,20 @@ Try it in your assistant:
 Score my engineering profile. I'm Jane Example, my LinkedIn is https://www.linkedin.com/in/janeexample/ and my GitHub is janeexample. It's my own profile.
 ```
 
+## REST API
+
+The same check without an MCP client: a REST API with a live endpoint, background tasks (`task-post`, `tasks-ready`, `task-get`), signed postbacks and a free sandbox that returns a fictional sample. Same keys and prices as MCP. The [API reference](https://www.engineeringleaders.io/engineering-profile-strength/api/) has each endpoint with code in curl, Python, Node.js and PHP, and the [OpenAPI 3.1 document](https://api.engineeringleaders.io/v1/openapi.json) works with code generators, Postman and ChatGPT Actions.
+
+```bash
+# free: the sandbox returns the fictional sample result at cost 0
+curl -X POST "https://api.engineeringleaders.io/v1/sandbox/profile-strength/live" \
+  -H "Authorization: Bearer $ELC_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '[{"full_name": "Jane Example", "requested_by_subject": true, "github": "janeexample"}]'
+```
+
+Drop `/sandbox` from the URL to run a real check ($0.09). Each answer has the same envelope: `status_code` (20000 = ok), `status_message`, `cost` and `tasks[]` with the result.
+
 ## Examples
 
 All examples use Dorota Zelvická, a fictional engineer. Nothing in them comes from a real person's report.
@@ -223,7 +238,7 @@ More on the [how it works page](https://www.engineeringleaders.io/engineering-pr
 ## Links
 
 - [Engineering Profile Strength](https://www.engineeringleaders.io/engineering-profile-strength/): product page
-- [Use with AI (MCP)](https://www.engineeringleaders.io/engineering-profile-strength/mcp/) · [A2A](https://www.engineeringleaders.io/engineering-profile-strength/a2a/) · [Docs](https://www.engineeringleaders.io/engineering-profile-strength/docs/) · [Pricing](https://www.engineeringleaders.io/engineering-profile-strength/pricing/)
+- [Use with AI (MCP)](https://www.engineeringleaders.io/engineering-profile-strength/mcp/) · [A2A](https://www.engineeringleaders.io/engineering-profile-strength/a2a/) · [REST API](https://www.engineeringleaders.io/engineering-profile-strength/api/) · [Docs](https://www.engineeringleaders.io/engineering-profile-strength/docs/) · [Pricing](https://www.engineeringleaders.io/engineering-profile-strength/pricing/)
 - [€10 report on the web](https://app.engineeringleaders.io/s/profile-strength) · [Apify Store](https://apify.com/engineering-leaders/engineering-profile-strength) · [Sample report (PDF)](https://www.engineeringleaders.io/engineering-profile-strength/sample-report.pdf)
 
 For a question or a bug, [open an issue](https://github.com/engineeringleaders/profile-strength-mcp/issues). If the server helps you, a star helps others find it.
